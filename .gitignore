@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.env
+
+# Testing, type checking, and notebooks
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# IDE and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# YOLO / machine learning artifacts
+runs/
+*.pt
+*.onnx
+*.engine
+*.tflite
+outputs/predictions/*
+outputs/logs/*
+outputs/trained_weights/*
+
+# Local dataset contents
+dataset/images/train/*
+dataset/images/val/*
+dataset/labels/train/*
+dataset/labels/val/*
+dataset/labels/*.cache
+dataset/annotations_xml/train/*
+dataset/annotations_xml/val/*
+dataset/samples/*

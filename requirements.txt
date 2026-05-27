@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+numpy
+matplotlib
+lxml
+torch
+torchvision
+pyyaml
+flask
