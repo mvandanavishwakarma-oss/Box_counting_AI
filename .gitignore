@@ -22,22 +22,8 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# YOLO / machine learning artifacts
+# Generated formats not currently needed in this project
 runs/
-*.pt
 *.onnx
 *.engine
 *.tflite
-outputs/predictions/*
-outputs/logs/*
-outputs/trained_weights/*
-
-# Local dataset contents
-dataset/images/train/*
-dataset/images/val/*
-dataset/labels/train/*
-dataset/labels/val/*
-dataset/labels/*.cache
-dataset/annotations_xml/train/*
-dataset/annotations_xml/val/*
-dataset/samples/*
